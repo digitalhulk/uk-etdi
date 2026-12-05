@@ -1,0 +1,767 @@
+2026-12-05 15:22:03,169 | INFO    | jobs | migrated + seeded: {'regions': 0, 'cities': 0, 'venues': 0, 'categories': 0, 'sources': 0}
+2026-12-05 15:22:03,396 | INFO    | pipeline | pipeline run 118 started (scheduled)
+2026-12-05 15:22:09,787 | INFO    | collector.football_fixtures | source=football_fixtures stage=collect status=HEALTHY duration_ms=6178 events=1464 endpoints=10/10 blocked=0
+2026-12-05 15:23:34,599 | INFO    | collector.venue_pages | source=venue_pages stage=collect status=HEALTHY duration_ms=84807 events=1292 endpoints=130/130 blocked=0
+2026-12-05 15:23:38,164 | INFO    | collector.universities | source=universities stage=collect status=HEALTHY duration_ms=3560 events=31 endpoints=2/2 blocked=0
+2026-12-05 15:26:14,776 | INFO    | collector.tourism | source=tourism stage=collect status=HEALTHY duration_ms=156608 events=244 endpoints=97/97 blocked=0
+2026-12-05 15:26:14,779 | INFO    | collector.ical_feeds | source=ical_feeds stage=collect status=EMPTY duration_ms=0 events=0 endpoints=0/0 blocked=0
+2026-12-05 15:26:14,781 | INFO    | collector.councils | source=councils stage=collect status=EMPTY duration_ms=0 events=0 endpoints=0/0 blocked=0
+2026-12-05 15:26:14,783 | INFO    | collector.colleges | source=colleges stage=collect status=EMPTY duration_ms=0 events=0 endpoints=0/0 blocked=0
+2026-12-05 15:26:14,785 | INFO    | collector.rss_feeds | source=rss_feeds stage=collect status=EMPTY duration_ms=0 events=0 endpoints=0/0 blocked=0
+2026-12-05 15:26:14,787 | INFO    | collector.schools | source=schools stage=collect status=EMPTY duration_ms=0 events=0 endpoints=0/0 blocked=0
+2026-12-05 15:26:14,789 | INFO    | collector.curated | source=curated stage=collect status=HEALTHY duration_ms=0 events=1 endpoints=0/0 blocked=0
+2026-12-05 15:26:25,449 | INFO    | pipeline | pipeline run 118 finished: SUCCESS in 262.06s
+pipeline run id: 118
+{
+  "generated_for": "2026-12-05",
+  "summary": {
+    "date": "2026-12-05",
+    "events_today": 87,
+    "events_tomorrow": 36,
+    "events_next_7_days": 305,
+    "events_next_30_days": 746,
+    "high": 66,
+    "very_high": 14,
+    "medium": 64,
+    "next_scheduled_run": "2026-12-06T06:00:00+00:00",
+    "data_freshness": {
+      "hours_since_last_success": 0.0,
+      "avg_freshness_score": 74.8,
+      "label": "FRESH"
+    },
+    "new_events": 128,
+    "changed_events": 35,
+    "cancelled_events": 0,
+    "sources_total": 13,
+    "sources_healthy": 10,
+    "sources_empty": 5,
+    "sources_blocked": 0,
+    "source_regressions": [],
+    "open_actions": 679,
+    "horizons": {
+      "today": 84,
+      "7d": 306,
+      "30d": 748,
+      "90d": 1638
+    },
+    "source_silent_events": 745
+  },
+  "by_category_7d": {
+    "comedy": 3,
+    "community": 106,
+    "conference": 1,
+    "education": 9,
+    "festival": 8,
+    "music": 36,
+    "sports": 99,
+    "theatre": 43
+  },
+  "pipeline_status": "SUCCESS",
+  "service_area": {
+    "cities": [
+      "London",
+      "Manchester",
+      "Birmingham",
+      "Leeds",
+      "Liverpool"
+    ],
+    "source": "env",
+    "top": [
+      {
+        "id": 1242,
+        "title": "Liverpool v Porto",
+        "date": "2026-12-09",
+        "time": "20:00",
+        "venue": "Anfield",
+        "city": "Liverpool",
+        "score": 91,
+        "demand_level": "VERY_HIGH",
+        "category": "sports",
+        "marketing_priority": "P1",
+        "top_action": "Optimise for \u201ctaxi to Anfield\u201d",
+        "post_window": {
+          "start": "22:15",
+          "end": "00:45",
+          "type": "departures",
+          "peak": "22:35"
+        },
+        "quality_level": "MEDIUM",
+        "source_confidence": "TRUSTED",
+        "status": "SCHEDULED",
+        "capacity": 61276
+      },
+      {
+        "id": 108,
+        "title": "Liverpool v Leeds",
+        "date": "2026-12-12",
+        "time": "15:00",
+        "venue": "Anfield",
+        "city": "Liverpool",
+        "score": 91,
+        "demand_level": "VERY_HIGH",
+        "category": "sports",
+        "marketing_priority": "P1",
+        "top_action": "Optimise for \u201ctaxi to Anfield\u201d",
+        "post_window": {
+          "start": "17:15",
+          "end": "19:45",
+          "type": "departures",
+          "peak": "17:35"
+        },
+        "quality_level": "MEDIUM",
+        "source_confidence": "TRUSTED",
+        "status": "SCHEDULED",
+        "capacity": 61276
+      },
+      {
+        "id": 493,
+        "title": "West Ham United v Middlesbrough",
+        "date": "2026-12-08",
+        "time": "20:00",
+        "venue": "London Stadium",
+        "city": "London",
+        "score": 89,
+        "demand_level": "VERY_HIGH",
+        "category": "sports",
+        "marketing_priority": "P1",
+        "top_action": "Optimise for \u201ctaxi to London Stadium\u201d",
+        "post_window": {
+          "start": "22:15",
+          "end": "00:45",
+          "type": "departures",
+          "peak": "22:35"
+        },
+        "quality_level": "MEDIUM",
+        "source_confidence": "TRUSTED",
+        "status": "SCHEDULED",
+        "capacity": 62500
+      },
+      {
+        "id": 507,
+        "title": "West Ham United v Bristol City",
+        "date": "2026-12-12",
+        "time": "15:00",
+        "venue": "London Stadium",
+        "city": "London",
+        "score": 89,
+        "demand_level": "VERY_HIGH",
+        "category": "sports",
+        "marketing_priority": "P1",
+        "top_action": "Optimise for \u201ctaxi to London Stadium\u201d",
+        "post_window": {
+          "start": "17:15",
+          "end": "19:45",
+          "type": "departures",
+          "peak": "17:35"
+        },
+        "quality_level": "MEDIUM",
+        "source_confidence": "TRUSTED",
+        "status": "SCHEDULED",
+        "capacity": 62500
+      },
+      {
+        "id": 100,
+        "title": "Spurs v Arsenal",
+        "date": "2026-12-06",
+        "time": "16:30",
+        "venue": "Tottenham Hotspur Stadium",
+        "city": "London",
+        "score": 88,
+        "demand_level": "VERY_HIGH",
+        "category": "sports",
+        "marketing_priority": "P1",
+        "top_action": "Optimise for \u201ctaxi to Tottenham Hotspur Stadium\u201d",
+        "post_window": {
+          "start": "18:45",
+          "end": "21:15",
+          "type": "departures",
+          "peak": "19:05"
+        },
+        "quality_level": "MEDIUM",
+        "source_confidence": "TRUSTED",
+        "status": "SCHEDULED",
+        "capacity": 62850
+      }
+    ]
+  },
+  "top_opportunities": [
+    {
+      "id": 1242,
+      "title": "Liverpool v Porto",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "venue": "Anfield",
+      "city": "Liverpool",
+      "score": 91,
+      "demand_level": "VERY_HIGH",
+      "category": "sports",
+      "marketing_priority": "P1",
+      "top_action": "Optimise for \u201ctaxi to Anfield\u201d",
+      "post_window": {
+        "start": "22:15",
+        "end": "00:45",
+        "type": "departures",
+        "peak": "22:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 61276
+    },
+    {
+      "id": 108,
+      "title": "Liverpool v Leeds",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "venue": "Anfield",
+      "city": "Liverpool",
+      "score": 91,
+      "demand_level": "VERY_HIGH",
+      "category": "sports",
+      "marketing_priority": "P1",
+      "top_action": "Optimise for \u201ctaxi to Anfield\u201d",
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 61276
+    },
+    {
+      "id": 493,
+      "title": "West Ham United v Middlesbrough",
+      "date": "2026-12-08",
+      "time": "20:00",
+      "venue": "London Stadium",
+      "city": "London",
+      "score": 89,
+      "demand_level": "VERY_HIGH",
+      "category": "sports",
+      "marketing_priority": "P1",
+      "top_action": "Optimise for \u201ctaxi to London Stadium\u201d",
+      "post_window": {
+        "start": "22:15",
+        "end": "00:45",
+        "type": "departures",
+        "peak": "22:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 62500
+    },
+    {
+      "id": 507,
+      "title": "West Ham United v Bristol City",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "venue": "London Stadium",
+      "city": "London",
+      "score": 89,
+      "demand_level": "VERY_HIGH",
+      "category": "sports",
+      "marketing_priority": "P1",
+      "top_action": "Optimise for \u201ctaxi to London Stadium\u201d",
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 62500
+    },
+    {
+      "id": 100,
+      "title": "Spurs v Arsenal",
+      "date": "2026-12-06",
+      "time": "16:30",
+      "venue": "Tottenham Hotspur Stadium",
+      "city": "London",
+      "score": 88,
+      "demand_level": "VERY_HIGH",
+      "category": "sports",
+      "marketing_priority": "P1",
+      "top_action": "Optimise for \u201ctaxi to Tottenham Hotspur Stadium\u201d",
+      "post_window": {
+        "start": "18:45",
+        "end": "21:15",
+        "type": "departures",
+        "peak": "19:05"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 62850
+    }
+  ],
+  "today": [
+    {
+      "id": 97,
+      "title": "Man Utd v Coventry",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "venue": "Old Trafford",
+      "city": "Manchester",
+      "score": 86,
+      "demand_level": "VERY_HIGH",
+      "category": "sports",
+      "marketing_priority": "P1",
+      "top_action": "Optimise for \u201ctaxi to Old Trafford\u201d",
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 74310
+    },
+    {
+      "id": 96,
+      "title": "Leeds v Ipswich",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "venue": "Elland Road",
+      "city": "Leeds",
+      "score": 82,
+      "demand_level": "VERY_HIGH",
+      "category": "sports",
+      "marketing_priority": "P1",
+      "top_action": "Optimise for \u201ctaxi to Elland Road\u201d",
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 37608
+    },
+    {
+      "id": 92,
+      "title": "Aston Villa v Crystal Palace",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "venue": "Villa Park",
+      "city": "Birmingham",
+      "score": 78,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to Villa Park\u201d",
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 42918
+    },
+    {
+      "id": 94,
+      "title": "Chelsea v Liverpool",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "venue": "Stamford Bridge",
+      "city": "London",
+      "score": 78,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to Stamford Bridge\u201d",
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 40341
+    },
+    {
+      "id": 4217,
+      "title": "Chelsea v Liverpool",
+      "date": "2026-12-05",
+      "time": "12:30",
+      "venue": "Stamford Bridge",
+      "city": "London",
+      "score": 78,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to Stamford Bridge\u201d",
+      "post_window": {
+        "start": "14:45",
+        "end": "17:15",
+        "type": "departures",
+        "peak": "15:05"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 40341
+    },
+    {
+      "id": 5411,
+      "title": "Level 42",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "venue": "The O2",
+      "city": "London",
+      "score": 78,
+      "demand_level": "HIGH",
+      "category": "music",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to The O2\u201d",
+      "post_window": {
+        "start": "22:00",
+        "end": "00:30",
+        "type": "departures",
+        "peak": "22:20"
+      },
+      "quality_level": "HIGH",
+      "source_confidence": "OFFICIAL",
+      "status": "SCHEDULED",
+      "capacity": 20000
+    },
+    {
+      "id": 4219,
+      "title": "Brentford v Man City",
+      "date": "2026-12-05",
+      "time": "20:00",
+      "venue": "Brentford Community Stadium",
+      "city": "London",
+      "score": 75,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to Brentford Community Stadium\u201d",
+      "post_window": {
+        "start": "22:15",
+        "end": "00:45",
+        "type": "departures",
+        "peak": "22:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 17250
+    },
+    {
+      "id": 4998,
+      "title": "Capital\u2019s Jingle Bell Ball",
+      "date": "2026-12-05",
+      "time": "16:30",
+      "venue": "The O2",
+      "city": "London",
+      "score": 75,
+      "demand_level": "HIGH",
+      "category": "music",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to The O2\u201d",
+      "post_window": {
+        "start": "16:30",
+        "end": "19:00",
+        "type": "departures",
+        "peak": "16:50"
+      },
+      "quality_level": "HIGH",
+      "source_confidence": "OFFICIAL",
+      "status": "SCHEDULED",
+      "capacity": 20000
+    },
+    {
+      "id": 4218,
+      "title": "Nott'm Forest v Brighton",
+      "date": "2026-12-05",
+      "time": "17:30",
+      "venue": "City Ground",
+      "city": "Nottingham",
+      "score": 73,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": null,
+      "post_window": {
+        "start": "19:45",
+        "end": "22:15",
+        "type": "departures",
+        "peak": "20:05"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 30404
+    },
+    {
+      "id": 480,
+      "title": "Charlton Athletic v Birmingham City",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "venue": "The Valley",
+      "city": "London",
+      "score": 72,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to The Valley\u201d",
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 27111
+    },
+    {
+      "id": 93,
+      "title": "Brentford v Man City",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "venue": "Brentford Community Stadium",
+      "city": "London",
+      "score": 71,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to Brentford Community Stadium\u201d",
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 17250
+    },
+    {
+      "id": 476,
+      "title": "Bristol City v Swansea City",
+      "date": "2026-12-05",
+      "time": "12:30",
+      "venue": "Ashton Gate Stadium",
+      "city": "Bristol",
+      "score": 71,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": null,
+      "post_window": {
+        "start": "14:45",
+        "end": "17:15",
+        "type": "departures",
+        "peak": "15:05"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 27000
+    },
+    {
+      "id": 5268,
+      "title": "UB40 Ft. Ali Campbell",
+      "date": "2026-12-05",
+      "time": "19:30",
+      "venue": "Utilita Arena Birmingham",
+      "city": "Birmingham",
+      "score": 71,
+      "demand_level": "HIGH",
+      "category": "music",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to Utilita Arena Birmingham\u201d",
+      "post_window": {
+        "start": "22:30",
+        "end": "01:00",
+        "type": "departures",
+        "peak": "22:50"
+      },
+      "quality_level": "HIGH",
+      "source_confidence": "OFFICIAL",
+      "status": "SCHEDULED",
+      "capacity": 15800
+    },
+    {
+      "id": 479,
+      "title": "Cardiff City v Lincoln City",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "venue": "Cardiff City Stadium",
+      "city": "Cardiff",
+      "score": 70,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": null,
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 33280
+    },
+    {
+      "id": 99,
+      "title": "Nott'm Forest v Brighton",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "venue": "City Ground",
+      "city": "Nottingham",
+      "score": 69,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": null,
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 30404
+    },
+    {
+      "id": 838,
+      "title": "Saracens v Northampton Saints",
+      "date": "2026-12-05",
+      "time": "17:30",
+      "venue": "StoneX Stadium",
+      "city": "London",
+      "score": 69,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to StoneX Stadium\u201d",
+      "post_window": {
+        "start": "19:45",
+        "end": "22:15",
+        "type": "departures",
+        "peak": "20:05"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 10500
+    },
+    {
+      "id": 4798,
+      "title": "Placebo 30th Anniversary Tour",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "venue": "OVO Arena Wembley",
+      "city": "London",
+      "score": 69,
+      "demand_level": "HIGH",
+      "category": "music",
+      "marketing_priority": "P2",
+      "top_action": "Optimise for \u201ctaxi to OVO Arena Wembley\u201d",
+      "post_window": {
+        "start": "23:00",
+        "end": "01:30",
+        "type": "departures",
+        "peak": "23:20"
+      },
+      "quality_level": "HIGH",
+      "source_confidence": "OFFICIAL",
+      "status": "SCHEDULED",
+      "capacity": 12500
+    },
+    {
+      "id": 477,
+      "title": "Middlesbrough v Derby County",
+      "date": "2026-12-05",
+      "time": "12:30",
+      "venue": "Riverside Stadium",
+      "city": "Middlesbrough",
+      "score": 68,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": null,
+      "post_window": {
+        "start": "14:45",
+        "end": "17:15",
+        "type": "departures",
+        "peak": "15:05"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 34742
+    },
+    {
+      "id": 483,
+      "title": "Stoke City v Queens Park Rangers",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "venue": "bet365 Stadium",
+      "city": "Stoke-on-Trent",
+      "score": 68,
+      "demand_level": "HIGH",
+      "category": "sports",
+      "marketing_priority": "P2",
+      "top_action": null,
+      "post_window": {
+        "start": "17:15",
+        "end": "19:45",
+        "type": "departures",
+        "peak": "17:35"
+      },
+      "quality_level": "MEDIUM",
+      "source_confidence": "TRUSTED",
+      "status": "SCHEDULED",
+      "capacity": 30089
+    },
+    {
+      "id": 1342,
+      "title": "Celebrate Christmas at Cheltenham",
+      "date": "2026-12-05",
+      "time": "12:00",
+      "venue": "Cheltenham Racecourse",
+      "city": "Cheltenham",
+      "score": 68,
+      "demand_level": "HIGH",
+      "category": "community",
+      "marketing_priority": "P2",
+      "top_action": null,
+      "post_window": {
+        "start": "15:00",
+        "end": "17:30",
+        "type": "departures",
+        "peak": "15:20"
+      },
+      "quality_level": "HIGH",
+      "source_confidence": "OFFICIAL",
+      "status": "SCHEDULED",
+      "capacity": 68500
+    }
+  ],
+  "disclaimer": "Scores and demand windows are modelled estimates, not observed taxi demand."
+}
